@@ -1,2 +1,2 @@
 @import "tailwindcss";
-@import "../../../node_modules/.pnpm/@nuxt+ui-pro@3.3.0_@babel+parser@7.28.0_@netlify+blobs@9.1.2_change-case@5.4.4_db0@0.3._d11abc3f03f86e63e3243f465a4d4b91/node_modules/@nuxt/ui-pro/dist/module.d.mts";
+@import "@nuxt/ui-pro";

@@ -1,5 +1,5 @@
 <template>
-<nav class="flex items-center justify-between bg-gray-200">
+<nav class="flex items-center justify-between bg-red-900">
   <UContainer>
     <div>
       <NuxtLink to="/">Home</NuxtLink>
